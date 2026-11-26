@@ -1,0 +1,24 @@
+---
+title: "DCC What I Like"
+description: ""
+date: "2026-08-31"
+#image: ""
+categories:
+  - play
+  - carl
+---
+
+Tanking/HealthBar/DR
+
+Talk Shows
+
+AI
+
+Everyone can Message!
+
+HeadsUpDisplay - everyone 'knows' everything about all the characters, so don't have to 'metagame' explain what skills you have (Point made by (Diffendice)[https://www.youtube.com/watch?v=VR4D_-C1BV0])
+
+
+Hotlist
+
+Move vs. Step

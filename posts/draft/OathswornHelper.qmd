@@ -1,0 +1,23 @@
+---
+title: "Oathsworn Helper"
+description: ""
+date: "2026-11-20"
+#image: ""
+categories:
+  - play
+---
+
+In introducing some friends to Oathsworn, I wanted to be ready and NOT have to dig into the rule book because I forgot some thing. Here's my cheatsheet (with help from [reddit](https://www.reddit.com/r/OathswornBoardGame/comments/1aows49/tips_for_first_play_session_most_forgotten_rules/) and [BGA](https://www.orderofgamers.com/downloads/Oathsworn_v1.3.pdf) threads)
+
+## Story
+
+Can use any combat token to refrest some / all card decks
+
+## Encounter
+
+Determination - if you miss, get a battle token and any tokens you used in the attempt
+
+Monsters do not crit or miss
+
+On a break, no knockback, bleeding, or extra attack
+

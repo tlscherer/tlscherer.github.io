@@ -1,0 +1,23 @@
+---
+title: "1st Floor Crawler Creation Materials - Dungeon Crawler Carl"
+description: ""
+date: "2026-11-24"
+image: "images/dcc_creation.png"
+categories:
+  - play
+  - carl
+---
+![My Military Brat took a turn into Drama Nerd](images/dcc_creation.png)
+
+Time to roll up some characters! The creation checklist in the Corebook and the Starter Set Crawlers & Customization are both solid. 
+
+## Tablesheet for easy in-person sharing
+
+Since my players were making them in person, I created a tablesheet of the backgrounds, weapons, and loose ends/regrets/traumas so that they could choose or use them as examples for creating their own without having to pass the book around. Here is a [PDF of the tablesheet](https://drive.google.com/file/d/1HLXF5WHUc7KXQ-6K0ya0A-sKSQ0fA9u2/view?usp=sharing).
+
+![Preview of the 1st-Floor Character Creation tablesheet](images/DCC Character Creation - Floor 1 Handout.pdf){width=100%}
+
+## Reordering the Character Sheet
+
+Fillable character sheets are already freely [available](https://store-kftzvkkgjv.mybigcommerce.com/content/File%20Storage%20for%20site/Dungeon%20Crawler%20Carl/RPG/Carl%20Character%20Sheet%20Fillable-V2_082026.pdf). I suggest printing double sided with page order 1, 4, 2, 3. That way you can have your hotlist peaking over the top of your main sheet during battles, and you don't have to keep flipping your main sheet to check your skills the rest of the time. Here's a [pre-reordered version of the character sheet](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing), minus the 3rd-floor add-ons.
+
