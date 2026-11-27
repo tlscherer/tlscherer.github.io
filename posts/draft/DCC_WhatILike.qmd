@@ -1,5 +1,5 @@
 ---
-title: "DCC What I Like"
+title: "Why I'm Excited about Dungeon Crawler Carl"
 description: ""
 date: "2026-08-31"
 #image: ""
@@ -7,18 +7,80 @@ categories:
   - play
   - carl
 ---
+I'm picky about starting a campaign. It's a real investment in never-enough time. I'm also real wary of 'shiny new things,' especially ports of intellectual property from tv/movie/book to TTRPG.
 
-Tanking/HealthBar/DR
+And yet, there's enough going on in the Dungeon Crawler Carl TTRPG that I scheduled a Session 0 with some friends. Based on scant experience - two plays at GenCon, some Youtube reviews, and skimming the Starter Set and Corebook - here are my hopes and fears for the game. 
+
+## Donut Hyped
+
+
+#### Flavor is Mandatory
+
+'Flavor is Free' is a common rpg mantra. In Carl, flavor feels mandatory. This is partly the game's vibe, partly the many sections on customization: skills and spells, race and class, mobs and bosses. An early example is that characters are encouraged to choose anything as their starting weapon, and then find the closest stat set to explain it. So if a mechanic starts with a tire iron, they can write it as 'tire iron (club)' and use club stats. My first character started with 'screwdriver (dagger)'. 
+
+#### Character Evolution
+
+In D&D, your class and subclass is largely your destiny. There are many lanes to choose, but their are lanes. In Carl, I am excited about the potential for character evolution and creating your own lane. If you start with the first-floor, everyone starts with a basic-bitch of a character, allowing for what [Ginny Di](https://www.youtube.com/watch?v=mmHM2Gij_Bc) described as a 'real people to superhero' story.
+
+Skills develop through use, a rule I've wanted since Elder Scrolls V: Skyrim. You don't even get a class till the 3rd floor, and even then they come with a bunch of one-time boosts instead of prescribing what you get for the rest of your character's development.
+
+
+#### Split GM-ality: The AI, Game Guides, Announcements, and More
+
+On the first floor, the players will get their first exposure to the AI that 'runs' the dungeon, a game guide that teaches them about the dungeon, and announcements that can change the dungeon. All of these are run by the GM and give the GM clear channels to communicate different things. There are some things that still only I as the 'GM' will know, like how combat is run in five phases and players get two actions, but for questions about locations, monsters, or quests, they can turn to their guide. 
+
+I also love how the AI gives the GM a free-pass to try rules, and if things aren't working or something needs a buff/de-buff the AI can patch the game later. Did a player find a potentially overpowered exploit? Instead of worrying that if I allow it once it'll break the game, let them use it a couple times before the AI nerfs it! The Corebook even encourages it.
+
+Then there are the Talk Shows, the Public Relations Agents, Liasons and Lawyers, plus other Crawlers. [Ginni Di](https://www.youtube.com/watch?v=mmHM2Gij_Bc) put it well, "NPCs sit in a super unique grey area that I don't think I've seen in any other game."
+
+
+#### Collaborative Lean-In
+
+Achievements
 
 Talk Shows
 
-AI
-
-Everyone can Message!
-
-HeadsUpDisplay - everyone 'knows' everything about all the characters, so don't have to 'metagame' explain what skills you have (Point made by (Diffendice)[https://www.youtube.com/watch?v=VR4D_-C1BV0])
 
 
-Hotlist
 
-Move vs. Step
+### 'Quality of Life' Improvements
+
+#### Identify and Message/Sending For All
+
+All characters have the equivalent of D&D spells Identify, Message, and Sending. All players can examine any item's properties.^[Gotta figure out how this interacts with the skills Determine Value and Arcane.] Any player can send a chat message to anyone in their party or any other player they've fist bumped. No more "While we are walking, I take John aside and whisper to him..." No spellcasters using up a precious spell slot to identify an item, or asking around if anyone has a scroll. I know those limitations can make for story beats, but I'm happy to skip them and get to the more interesting parts. 
+
+
+#### The Hotlist
+
+In combat, you can use items or spells or weapons that you add to your 'hotlist'. Otherwise, you have to spend an extra action digging through your inventory. This clever game design eliminates so many silly D&D bits. It takes care of preparing spells, it gets rid of having to drop your bow to pull out your sword, and it gets rid of hand-waving digging out potions to consume. Most of all, I think it'll shorten decision time as you aren't going through your whole inventory and spell list. 
+
+I do think the hotlist should not be on the back of the main character sheet so you don't have to flip back an forth. Here is a [reordered version](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing) for double-sided printing. 
+
+
+#### The Heads Up Display (HUD)
+
+Giving players an in-game HUD offers a number of Quality of life perks. Health bars make it readily apparent how all your friends and foes are doing, no more asking if something is 'bloodied' or GM's trying to hint at how hard (or not) something hit. The translation system means we can ditch languages. (Diffendice)[https://www.youtube.com/watch?v=VR4D_-C1BV0] talks about how in their first play he loved how characters having an in game HUD meant that the characters know everything about themselves, so the player doesn't have to metagame knowing things about the character that the character wouldn't know. And there's an in-game scratch pad, so your character can review their notes as you the player reviews your notes!
+
+
+#### Everyone's a (self) Healer
+
+All players start with the spell Heal Self. No one 'HAS TO' play the healer, because everyone's a healer, at least a little bit! 
+
+
+### Tactical Mechanics
+
+#### Health Bar / Damage Resistance / Tanking
+In my first convention play, I was a shield-wielding alligator person with a skill that let me jump in front of attacks to protect my party. In D&D, tanking feels finicky and focuses on keeping foes away from your wizards with attacks of opportunity and the sentinel feat, but here it was straight-forward; thanks to the damage resistance and health bar rules, it also felt powerful. 
+
+#### Step and Move
+
+Instead of a 30 ft move action every turn, Carl characters can spend an move to go 20 ft and EVERY action gets a 10 ft step, so a move still gets 30 ft total. At first I thought this was clunky, but I've gotten excited about the tactical dimension this could add. If characters are often using their two actions to evade and attack, they'll still have 20 ft of move every turn but that movement feels more precious somehow. I've only had theater-of-the-mind combats so far, where it's still great to use the step to hand wave positioning, so maybe this gets clunky on a grid but I'm excited to see. 
+
+
+
+
+
+
+## Carl Cautious
+
+

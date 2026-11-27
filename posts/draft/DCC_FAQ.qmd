@@ -1,0 +1,12 @@
+---
+title: "FAQ - Dungeon Crawler Carl"
+description: ""
+date: "2026-11-24"
+image: ""
+categories:
+  - play
+  - carl
+---
+
+Can PCs have spells that don't fit on their hotlist?
+

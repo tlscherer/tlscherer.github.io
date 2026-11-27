@@ -10,6 +10,7 @@
     "listing": "/index.html",
     "items": [
       "/posts/DCC_CharacterCreationFloor1.html",
+      "/posts/draft/DCC_FAQ.html",
       "/posts/DCC_StarterSet.html",
       "/posts/draft/OathswornHelper.html",
       "/posts/ConcordCoalition.html",
@@ -17,7 +18,8 @@
       "/posts/FPforthePeople.html",
       "/posts/peerreviewedgaming.html",
       "/posts/gencon2026.html",
-      "/posts/draft/DCC_WhatILike.html"
+      "/posts/draft/DCC_WhatILike.html",
+      "/posts/draft/DCC_HowIPrepped.html"
     ]
   },
   {
@@ -31,11 +33,13 @@
     "listing": "/play.html",
     "items": [
       "/posts/DCC_CharacterCreationFloor1.html",
+      "/posts/draft/DCC_FAQ.html",
       "/posts/DCC_StarterSet.html",
       "/posts/draft/OathswornHelper.html",
       "/posts/peerreviewedgaming.html",
       "/posts/gencon2026.html",
-      "/posts/draft/DCC_WhatILike.html"
+      "/posts/draft/DCC_WhatILike.html",
+      "/posts/draft/DCC_HowIPrepped.html"
     ]
   },
   {
