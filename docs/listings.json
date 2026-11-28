@@ -9,8 +9,11 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/play/DCC_WhatILike.html",
+      "/posts/play/DCC_HowIPrepped.html",
       "/posts/play/DCC_CharacterCreationFloor1.html",
       "/posts/play/DCC_StarterSet.html",
+      "/posts/play/DCC_FAQ.html",
       "/posts/play/OathswornHelper.html",
       "/posts/ConcordCoalition.html",
       "/posts/FPaccountabilility.html",
@@ -29,8 +32,11 @@
   {
     "listing": "/play.html",
     "items": [
+      "/posts/play/DCC_WhatILike.html",
+      "/posts/play/DCC_HowIPrepped.html",
       "/posts/play/DCC_CharacterCreationFloor1.html",
       "/posts/play/DCC_StarterSet.html",
+      "/posts/play/DCC_FAQ.html",
       "/posts/play/OathswornHelper.html",
       "/posts/peerreviewedgaming.html",
       "/posts/gencon2026.html"
