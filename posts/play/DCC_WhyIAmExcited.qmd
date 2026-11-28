@@ -13,7 +13,6 @@ I'm picky about starting a campaign. It's a real investment in never-enough time
 And yet, there's enough going on in the Dungeon Crawler Carl TTRPG that I scheduled a Session 0 with some friends. Based on two convention plays, some Youtube reviews, and skimming the Starter Set and Corebook - here are my hopes and fears for the game. 
 
 
-
 ## Hyped like Princess Donut
 
 ### Big Vibes
@@ -83,11 +82,15 @@ Instead of a 30 ft move action every turn, Carl characters can spend an move to 
 
 With lots to be excited about, there are a few concerns I am interested to see how they play out. 
 
-#### So much to keep in mind
+#### So Much To Keep In Mind
+
+Dungeon Crawler Carl feels less crunchy than D&D, but a couple aspects make it feel like there is more for the GM to keep track of. For example, character can gain new skills if they try something they are unskilled in. This is awesome, but it means I should have a good sense of all the pre-written skills so I know if one of those are appropriate or if they get a custom skill. [Here](DCC_HowIPrepped.qmd) is how I prepped for the campaign. 
 
 
+#### A Pre-Set Mood 
 
-Limited collaborative space / pre-assigned gimmick
+While Dungeon Crawler Carl offers lots of flexibility and worldbuilding inside dungeon, the overarching setting is pre-assigned and feels difficult to get away from. The entire planet is being strip-mined, and in the process everyone is fighting through an intergalatic Hunger Games meets Squid Games. It feels like this limits what the big story can be and how it can feel. Even if the party is air quotes "victorious", their victory comes in the shadow of the destruction of Earth and the end of humanity. Feels like that could put a damper on our shenanigans?
 
 
-
+### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
+{{< bluesky-comments 3n3fe6pybis2gpybis2g >}}

@@ -10,3 +10,5 @@ categories:
 
 Can PCs have spells that don't fit on their hotlist?
 
+### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
+{{< bluesky-comments bskylinktobeadded >}}

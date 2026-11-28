@@ -7,3 +7,6 @@ categories:
   - play
   - carl
 ---
+
+### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
+{{< bluesky-comments bskylinktobeadded >}}
