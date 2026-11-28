@@ -9,10 +9,9 @@
   {
     "listing": "/index.html",
     "items": [
-      "/posts/DCC_CharacterCreationFloor1.html",
-      "/posts/draft/DCC_FAQ.html",
-      "/posts/DCC_StarterSet.html",
-      "/posts/draft/OathswornHelper.html",
+      "/posts/play/DCC_CharacterCreationFloor1.html",
+      "/posts/play/DCC_StarterSet.html",
+      "/posts/play/OathswornHelper.html",
       "/posts/ConcordCoalition.html",
       "/posts/FPaccountabilility.html",
       "/posts/FPforthePeople.html",
@@ -30,10 +29,9 @@
   {
     "listing": "/play.html",
     "items": [
-      "/posts/DCC_CharacterCreationFloor1.html",
-      "/posts/draft/DCC_FAQ.html",
-      "/posts/DCC_StarterSet.html",
-      "/posts/draft/OathswornHelper.html",
+      "/posts/play/DCC_CharacterCreationFloor1.html",
+      "/posts/play/DCC_StarterSet.html",
+      "/posts/play/OathswornHelper.html",
       "/posts/peerreviewedgaming.html",
       "/posts/gencon2026.html"
     ]
