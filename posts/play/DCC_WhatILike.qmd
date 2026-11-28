@@ -11,10 +11,13 @@ draft: true
 ---
 I'm picky about starting a campaign. It's a real investment in never-enough time. I'm also real wary of 'shiny new things,' especially ports of intellectual property from tv/movie/book to TTRPG.
 
-And yet, there's enough going on in the Dungeon Crawler Carl TTRPG that I scheduled a Session 0 with some friends. Based on scant experience - two plays at GenCon, some Youtube reviews, and skimming the Starter Set and Corebook - here are my hopes and fears for the game. 
+And yet, there's enough going on in the Dungeon Crawler Carl TTRPG that I scheduled a Session 0 with some friends. Based on two convention plays, some Youtube reviews, and skimming the Starter Set and Corebook - here are my hopes and fears for the game. 
 
-## Donut Hyped
 
+
+## Hyped like Princess Donut
+
+### Big Vibes
 
 #### Flavor is Mandatory
 
@@ -50,13 +53,11 @@ Using this as a homebrew springboard, I might also steal the bit from Triangle A
 
 All characters have the equivalent of D&D spells Identify, Message, and Sending. All players can examine any item's properties.^[Gotta figure out how this interacts with the skills Determine Value and Arcane.] Any player can send a chat message to anyone in their party or any other player they've fist bumped. No more "While we are walking, I take John aside and whisper to him..." No spellcasters using up a precious spell slot to identify an item, or asking around if anyone has a scroll. I know those limitations can make for story beats, but I'm happy to skip them and get to the more interesting parts. 
 
-
 #### The Hotlist
 
 In combat, you can use items or spells or weapons that you add to your 'hotlist'. Otherwise, you have to spend an extra action digging through your inventory. This clever game design eliminates so many silly D&D bits. It takes care of preparing spells, it gets rid of having to drop your bow to pull out your sword, and it gets rid of hand-waving digging out potions to consume. Most of all, I think it'll shorten decision time as you aren't going through your whole inventory and spell list. 
 
-I do think the hotlist should not be on the back of the main character sheet so you don't have to flip back an forth. Here is a [reordered version](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing) for double-sided printing. 
-
+I do think the hotlist should not be on the back of the main character sheet so you don't have to flip back an forth. Here is a [reordered version](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing) for double-sided printing.
 
 #### The Heads Up Display (HUD)
 
@@ -65,7 +66,7 @@ Giving players an in-game HUD offers a number of Quality of life perks. Health b
 
 #### Everyone's a (self) Healer
 
-All players start with the spell Heal Self. No one 'HAS TO' play the healer, because everyone's a healer, at least a little bit! 
+All players start with the spell Heal Self. No one 'HAS TO' play the healer, because everyone's a healer, at least a little. 
 
 
 ### Tactical Mechanics
@@ -79,12 +80,13 @@ Instead of a 30 ft move action every turn, Carl characters can spend an move to 
 
 
 
+## Cautious like Carl
+
+With lots to be excited about, there are a few concerns I am interested to see how they play out. 
+
+#### So much to keep in mind
 
 
-
-## Carl Cautious
-
-So much to keep in mind
 
 Limited collaborative space / pre-assigned gimmick
 

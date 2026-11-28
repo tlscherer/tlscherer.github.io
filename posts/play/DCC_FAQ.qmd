@@ -6,6 +6,7 @@ image: ""
 categories:
   - play
   - carl
+draft: true
 ---
 
 Can PCs have spells that don't fit on their hotlist?
