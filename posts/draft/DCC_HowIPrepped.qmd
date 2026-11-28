@@ -1,9 +1,10 @@
 ---
 title: "How I Prepped to GM Dungeon Crawler Carl"
 description: ""
-date: "2026-08-31"
+date: "2026-11-29"
 #image: ""
 categories:
   - play
   - carl
+draft: true
 ---

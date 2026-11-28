@@ -1,11 +1,13 @@
 ---
 title: "Why I'm Excited about Dungeon Crawler Carl"
 description: ""
-date: "2026-08-31"
+date: "2026-11-28"
 #image: ""
 categories:
   - play
   - carl
+draft: true
+
 ---
 I'm picky about starting a campaign. It's a real investment in never-enough time. I'm also real wary of 'shiny new things,' especially ports of intellectual property from tv/movie/book to TTRPG.
 

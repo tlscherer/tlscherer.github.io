@@ -39,6 +39,7 @@ website:
       - text: "<span style='background-color: #0A66C2; color: white; padding: 4px 6px; border-radius: 4px; display: inline-flex; align-items: center;'>{{< fa brands linkedin >}}</span>"
         href: https://www.linkedin.com/in/thomas-scherer-b468847/
         target: _blank
+  draft-mode: unlinked
 
 
   # google-analytics:
