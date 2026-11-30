@@ -1,14 +1,26 @@
 ---
 title: "FAQ - Dungeon Crawler Carl"
+draft: true
 description: ""
-date: "2026-11-24"
+date: "2026-11-30"
 image: ""
 categories:
   - play
   - carl
 ---
 
-Can PCs have spells that don't fit on their hotlist?
+#### Can PCs have spells that don't fit on their hotlist?
+
+#### What do with NPCs without Stat Blocks?
+
+#### What are the restrictions on each floor?
+
+#### Can crawler attempt untrained passive skills like dodge or double tap?
+
+Nope. "A crawler can’t attempt a Spell without Ranks in the Spell (unless it’s a scroll). Similarly, a Skill designated as Passive doesn’t require a Skill Check to be made and cannot be attempted untrained, nor does a Passive Skill receive advancement marks (p. 169) through normal use." (Corebook pg 58)
+
+If a crawler gets a skill by other means like an item, then trains it, then loses the item, the skill will go down in ranks but doesn't disappear.
+
 
 ### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
 {{< bluesky-comments bskylinktobeadded >}}
