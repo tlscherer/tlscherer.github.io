@@ -10,10 +10,10 @@ website:
     left:
       - text: AbroadReview
         href: https://www.AbroadReview.com
-      - text: Politics
-        href: politics.qmd
       - text: Foreign Policy
         href: foreignpolicy.qmd
+      - text: Politics
+        href: politics.qmd
       - text: Play
         href: play.qmd
       - text: More
