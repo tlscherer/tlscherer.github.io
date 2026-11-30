@@ -1,6 +1,6 @@
 ---
 title: "Play"
-subtitle: "Posts focused on playing games with your friends"
+subtitle: "Posts about playing games with your friends"
 listing:
   contents: posts
   include:

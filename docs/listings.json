@@ -9,6 +9,8 @@
   {
     "listing": "/index.html",
     "items": [
+      "/posts/play/DCC_HowIPrepped.html",
+      "/posts/play/DCC_FAQ.html",
       "/posts/play/DCC_WhyIAmExcited.html",
       "/posts/play/DCC_CharacterCreationFloor1.html",
       "/posts/play/DCC_StarterSet.html",
@@ -30,6 +32,7 @@
   {
     "listing": "/play.html",
     "items": [
+      "/posts/play/DCC_HowIPrepped.html",
       "/posts/play/DCC_WhyIAmExcited.html",
       "/posts/play/DCC_CharacterCreationFloor1.html",
       "/posts/play/DCC_StarterSet.html",
