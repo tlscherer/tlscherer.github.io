@@ -12,13 +12,17 @@ categories:
 With [crawlers created](https://tlscherer.com/posts/play/DCC_CharacterCreationFloor1.html) and safety rules covered, we're off to Session 1!
 
 The plan for the session was pretty straightforward:
-- Earth Building Collapse and Announcement
-- Players go down the stairs with everyone coming together up on Level 1
-- Describe HUD and Environment
-- A "Strong Start" turns into combat
-- Simple journey to Tutorial Guild with pace speed, survival, and perception
-- Creature challenge to get into Tutorial Guild
-- Game guide introduction, achievements and loot, level and rank improvement
+
+* Earth Building Collapse and Announcement
+* Players go down the stairs with everyone coming together in the dungeon
+* Describe HUD and Environment
+* A "Strong Start" turns into combat
+* Simple journey to Tutorial Guild 
+  + introduce pace speed and test survival and perception
+* Creature challenge to get into Tutorial Guild
+* Game guide introduction
+* Achievements and loot
+* Level and rank improvement
 
 I used the Corebook's announcement (pg. 15) as it felt more complete than the Starter Set. The Environment, Strong Start, and Mobs were drawn from the Starter Set's *Game Master's Campaign Toolkit* since Corebook doesn't have Floor 1 materials (see [Corebook vs Starter Set material comparison](https://tlscherer.com/posts/play/DCC_StarterSet.html)).
 
