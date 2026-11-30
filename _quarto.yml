@@ -5,6 +5,7 @@ absolute-url: "https://www.tlscherer.com"
 website:
   title: "Thomas Leo Scherer"
   site-url: "https://www.tlscherer.com"  
+  favicon: images/dav.jpg   # little tab icon
   navbar:
     background: '#B31B1B'  # You can change the background color here
     left:
