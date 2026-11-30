@@ -12,7 +12,5 @@ title-block-banner: false
 ---
 
 ::: {.column-body style="margin-bottom: 2rem;"}
-Welcome to my personal site.
-
-I run [AbroadReview](www.abroadreview.com) where I write living summaries of the best academic research on international relations.
+Welcome to my personal site with posts on foreign policy, politics, and play. I post my living summaries of the best academic research on international relations on [AbroadReview](www.abroadreview.com).
 :::
