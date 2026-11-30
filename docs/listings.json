@@ -1,12 +1,5 @@
 [
   {
-    "listing": "/foreignpolicy.html",
-    "items": [
-      "/posts/FPaccountabilility.html",
-      "/posts/FPforthePeople.html"
-    ]
-  },
-  {
     "listing": "/index.html",
     "items": [
       "/posts/play/DCC_HowIPrepped.html",
@@ -20,10 +13,9 @@
     ]
   },
   {
-    "listing": "/gaming.html",
+    "listing": "/politics.html",
     "items": [
-      "/posts/peerreviewedgaming.html",
-      "/posts/gencon2026.html"
+      "/posts/ConcordCoalition.html"
     ]
   },
   {
@@ -37,9 +29,10 @@
     ]
   },
   {
-    "listing": "/politics.html",
+    "listing": "/foreignpolicy.html",
     "items": [
-      "/posts/ConcordCoalition.html"
+      "/posts/FPaccountabilility.html",
+      "/posts/FPforthePeople.html"
     ]
   }
 ]
