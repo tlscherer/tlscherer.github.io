@@ -1,5 +1,6 @@
 ---
 title: "GenCon 2026"
+draft: true
 description: "Gameplays and takeaways from nerd-vana"
 date: "2026-08-31"
 #image: ""

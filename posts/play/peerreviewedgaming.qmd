@@ -1,5 +1,6 @@
 ---
 title: "Peer-reviewed Gaming"
+draft: true
 description: "Why did a university press have a booth at GenCon?"
 date: "2026-08-31"
 #image: ""
