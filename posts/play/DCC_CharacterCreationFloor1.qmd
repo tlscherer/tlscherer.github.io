@@ -27,7 +27,7 @@ I encouraged players to pick skills based on vibes and to hold off on getting th
 
 ## Reordering the Character Sheet
 
-Fillable character sheets are already freely [available](https://store-kftzvkkgjv.mybigcommerce.com/content/File%20Storage%20for%20site/Dungeon%20Crawler%20Carl/RPG/Carl%20Character%20Sheet%20Fillable-V2_082026.pdf). I suggest printing double sided with page order 1, 4, 2, 3. That way you can have your hotlist peaking over the top of your main sheet during battles, and you don't have to keep flipping your main sheet to check your skills the rest of the time. Here's a [pre-reordered version of the character sheet](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing), minus the 3rd-floor add-ons.
+Fillable character sheets are already freely [available](https://store-kftzvkkgjv.mybigcommerce.com/content/File%20Storage%20for%20site/Dungeon%20Crawler%20Carl/RPG/Carl%20Character%20Sheet%20Fillable-V2_082026.pdf). I suggest printing double-sided with page order 1, 4, 2, 3. That way you can have your hotlist peeking over the top of your main sheet during battles, and you don't have to keep flipping your main sheet to check your skills the rest of the time. Here's a [pre-reordered version of the character sheet](https://drive.google.com/file/d/1X4ezwwNoOVGUZcCkSAbq9Eo8WRajp0p2/view?usp=sharing), minus the 3rd-floor add-ons.
 
 ### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
 {{< bluesky-comments 3n3fecyerks2g >}}
