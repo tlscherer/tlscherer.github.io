@@ -1,0 +1,20 @@
+---
+title: "Loot Helper - Dungeon Crawler Carl"
+draft: true
+description: ""
+date: "2026-12-01"
+image: ""
+categories:
+  - play
+  - carl
+---
+
+Table of box guidance
+
+Boxs per level?
+
+Suggestions - loot as options and character choices
+
+
+### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
+{{< bluesky-comments bskylinktobeadded >}}

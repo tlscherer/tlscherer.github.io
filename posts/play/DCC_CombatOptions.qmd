@@ -1,0 +1,62 @@
+---
+title: "Combat Options - Dungeon Crawler Carl"
+draft: false
+description: ""
+date: "2026-12-04"
+image: "images/dcc_combatactions.png"
+categories:
+  - play
+  - carl
+---
+
+![Actions I overlooked in the Corebook](images/dcc_combatactions.png)
+
+
+Once players get the basic flow of combat, there are a number of less obvious actions they could consider. You could offer these to players on a help card, but my preference is to suggest them if players ponder something close to them or by having the game guide suggest them, especially after the guide starts seeing the party in action.
+
+### Non-skill Actions
+
+There are two non-skill actions I initially missed that seem great for both empowering characters and allowing RP.
+
+* **Call a Play** - aid an ally by proposing an action. Roll 2d6 and keep the higher as the ‘Called Play bonus’. When an ally performs the proposed action, the play caller can give the Called Play bonus for the ally to add to their Skill Check total, or, if the Skill Check would already succeed, add the Called Play bonus to their damage roll instead.
+
+* **Intervene** - aid an ally's roll *after the fact*, adding 1d6 to it. This is why the game highlights near misses, to queue where intervening is likely to turn a fail into a success.
+
+Similar to how [all crawlers essentially get the D&D spells message and sending](https://tlscherer.com/posts/play/DCC_WhyIAmExcited.html#identify-and-messagesending-for-all), all crawlers can act like a D&D bard to help allies succeed. It's great that you can do this after the fact with **Intervene**, but forethought is rewarded since **Call a Play** is even stronger 
+
+
+### Skill actions
+
+Unless players have memorized the skill list (which I would discourage as a GM), they won't know there are a bunch of skills they can try even if they are untrained (aka Rank 0). 
+
+* **Tactics** - Unopposed skill check to give allies a +1 to attack, damage, or evade for the battle. Can only be attempted once per combat.
+* **Intimidate** - stagger an opponent with more debuffs at higher ranks.
+* **First Aid** - treat someone so they regain a health bar (can only receive once between rests).
+* **Hide in Shadows** - For a temporary retreat, get in cover and hide to 'become invisible to Mobs and the HUDs of other crawlers'.
+* **Leadership** - coordinate between groups during a boss battle
+* **Wrasslin** - if a player wants to grapple someone, they use this hand-to-hand combat skill to give the Held debuff.
+
+Before combat starts, anyone can try to get a drop on your target  
+
+* **Ambush** - before combat, you can gain a starting surprise action against an approaching foe, even if mobs know you're around. If unseen, you also get advantage.
+* **Stealth** - On a success vs. a mob's Int, a crawler goes unnoticed and gains 1 non-Attack Action. 
+
+After the GM states foe intentions, anyone can try the following interrupts:
+
+* **Shield Block** - Roll a check for every attack against you to reduce it to half damage. Evade seems preferable unless your Str is much higher than your Dex, but higher Shield Block also gives shield bash.
+* **Taunt** - draw an attack or two away from your squishy allies.
+
+Note that First Aid can't be used as an interrupt, but healing items and spells on your hotlist can be. 
+
+
+### Custom Skill or Stat Check?
+
+As crawlers try new actions, a question for GMs is whether the action could be a custom skill or a simple stat check. For example, a crawler might try to shove a mob. **Toss** exists as a strong hand-to-hand damage effect that moves targets, but it is a passive skill, so crawlers can't attempt it untrained. 
+
+The choice is whether to leave it as a simple strength stat check and the crawler can't add it as a skill, or make it a skill that can be added and trained by attempting at rank 0, which would mean the current attempt is at disadvantage. In this example, I'd call it a stat check but check in with the player if this is something they'd like to develop into a skill, such as a ramming attack that can shove and give the Take Down debuff.
+
+
+### Comments powered by [Bluesky Comments](https://quarto-ext.github.io/bluesky-comments/)
+
+{{< bluesky-comments bskylinktobeadded >}}
+

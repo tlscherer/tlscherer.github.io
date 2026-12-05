@@ -15,6 +15,30 @@ categories:
 
 #### What are the restrictions on each floor?
 
+#### Can animal characters hold weapons?
+
+#### Ranged attacks in melee?
+
+Have disadvantage.
+
+#### Do you train evade?
+
+
+#### Stealth and hiding and ambush
+
+#### Using your charms
+Good first impression vs. diplomacy vs. persuasion
+
+#### How does throw work? Needed for dynamite?
+
+Throw is skill check that is considered an attack if you're trying to hit a foe. Before the throw, an explosives check (or goblin explosives check) is to see whether there is some mishap in the handling. 
+
+#### Help
+
+Helping in combat is done with **Intervene** or **Call a Play** if it's planned. Outside of combat, the **Help** action can add a d6 to a skill check if helper is trained in the skill and a d2 otherwise.
+
+#### Shopping?
+
 #### Can crawler attempt untrained passive skills like dodge or double tap?
 
 Nope. "A crawler can’t attempt a Spell without Ranks in the Spell (unless it’s a scroll). Similarly, a Skill designated as Passive doesn’t require a Skill Check to be made and cannot be attempted untrained, nor does a Passive Skill receive advancement marks (p. 169) through normal use." (Corebook pg 58)
